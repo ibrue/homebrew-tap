@@ -1,6 +1,6 @@
 cask "chill" do
-  version "1.0.0"
-  sha256 "d331f58e37a172324ac07d0c153b6703903985dcbe690627607024d1bb9deb80"
+  version "1.0.1"
+  sha256 "b4763ed324546ce0e0843daa92bf1e51aaf8fddaed6b18cb5b1cb5b971d35fc0"
 
   url "https://github.com/ibrue/chill/releases/download/v#{version}/Chill-v#{version}.pkg"
   name "Chill"
